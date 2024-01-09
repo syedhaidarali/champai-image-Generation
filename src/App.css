@@ -48,7 +48,7 @@ body {
 .hero-contanier-1 {
   color: #f2f2f2;
   text-align: center;
-  
+
   font-style: normal;
   letter-spacing: 0.8px;
   width: 100%;
@@ -97,7 +97,7 @@ body {
   /* line-height: 21px; */
   /* letter-spacing: 0.8px; */
 }
-.hero-container-2{
+.hero-container-2 {
   margin-top: -222px;
 }
 .hero-container-2 img {
@@ -126,7 +126,7 @@ body {
   color: #f2f2f2;
   background: none;
   text-align: center;
-  
+
   font-size: 48px;
   font-style: normal;
   font-weight: 700;
@@ -234,7 +234,7 @@ body {
 }
 .about-cont2 {
   color: #f2f2f2;
-  
+
   font-size: 24px;
   font-style: normal;
   font-weight: 500;
@@ -251,7 +251,6 @@ body {
 .about-cont2 h2 {
   color: #f2f2f2;
 
-  
   font-size: 24px;
   font-style: normal;
   font-weight: 700;
@@ -261,7 +260,6 @@ body {
 .about-p p {
   color: #acacac;
 
-
   font-size: 16px;
   font-style: normal;
   font-weight: 400;
@@ -269,7 +267,7 @@ body {
 }
 .about-p h1 {
   color: #f2f2f2;
-  
+
   font-size: 38px;
   font-style: normal;
   font-weight: 700;
@@ -287,8 +285,8 @@ body {
 }
 .feature-sec {
   background: url(../src/assets/vector1.png);
-background-repeat: no-repeat;
-background-size: cover;
+  background-repeat: no-repeat;
+  background-size: cover;
   width: 100%;
   height: 678.08px;
   flex-shrink: 0;
@@ -297,7 +295,7 @@ background-size: cover;
 .feature_heading {
   color: #f2f2f2;
   text-align: center;
-  
+
   font-size: 48px;
   font-style: normal;
   font-weight: 700;
@@ -382,7 +380,6 @@ background-size: cover;
   margin: 26px;
 }
 
-
 .image-section {
   width: 100%;
   height: 1399.33px;
@@ -398,7 +395,7 @@ background-size: cover;
   align-items: center;
   margin-top: 92px;
 }
-.image-section .active{
+.image-section .active {
   background: #32a86e;
 }
 .image-section p {
@@ -506,7 +503,7 @@ background-size: cover;
 .package-sec h1 {
   color: #f2f2f2;
   text-align: center;
-  
+
   font-size: 48px;
   font-style: normal;
   font-weight: 700;
@@ -572,7 +569,7 @@ background-size: cover;
 .package-card1 h4 {
   color: #f2f2f2;
   text-align: center;
-  
+
   font-size: 24px;
   font-style: normal;
   font-weight: 700;
@@ -602,7 +599,7 @@ background-size: cover;
 }
 .package-card1 h5 {
   color: #f2f2f2;
-  
+
   font-size: 20px;
   font-style: normal;
   font-weight: 700;
@@ -706,7 +703,7 @@ background-size: cover;
 .package-card2 h4 {
   color: #fff;
   text-align: center;
-  
+
   font-size: 24px;
   font-style: normal;
   font-weight: 700;
@@ -736,7 +733,7 @@ background-size: cover;
 }
 .package-card2 h5 {
   color: #fff;
-  
+
   font-size: 20px;
   font-style: normal;
   font-weight: 700;
@@ -842,7 +839,7 @@ background-size: cover;
 .package-card3 h4 {
   color: #f2f2f2;
   text-align: center;
-  
+
   font-size: 24px;
   font-style: normal;
   font-weight: 700;
@@ -872,7 +869,7 @@ background-size: cover;
 }
 .package-card3 h5 {
   color: #f2f2f2;
-  
+
   font-size: 20px;
   font-style: normal;
   font-weight: 700;
@@ -962,3 +959,23 @@ background-size: cover;
   background: none;
   margin-left: 20px;
 }
+.comment-sec {
+  width: 100%;
+  height: 570.95px;
+  background: #acacac;
+}
+.comment-sec h1
+{
+  align-content: center;
+  text-align: center;
+  letter-spacing: 0.8px;
+  padding-top:62px ;
+}
+.comment-sec p
+{
+  line-height: 25.6px;
+  text-align: center;
+  letter-spacing: 0.8px;
+  padding-top: 23px;
+}
+

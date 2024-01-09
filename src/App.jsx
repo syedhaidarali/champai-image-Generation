@@ -5,6 +5,7 @@ import About from "./components/About";
 import Feature from "./components/Feature";
 import Image from "./components/Image";
 import Package from "./components/Package";
+import Comment from "./components/Comment";
 function App() {
   return (
     <>
@@ -19,6 +20,7 @@ function App() {
      <Feature/>
      <Image/>
     <Package/>
+    <Comment/>
     </>
   );
 }
