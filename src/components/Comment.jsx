@@ -1,4 +1,5 @@
 import React from "react";
+import { coment1 } from "../assets";
 
 const Comment = () => {
   return (
@@ -11,6 +12,9 @@ const Comment = () => {
         AI content generation website is a platform that utilizes <br />
         artificial intelligence technologies, such as natural
       </p>
+      <div className="coment-cards">
+        <img src={coment1} alt="" />
+      </div>
     </div>
   );
 };

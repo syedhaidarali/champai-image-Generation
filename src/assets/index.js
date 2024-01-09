@@ -20,3 +20,10 @@ export {default as gallery7} from "./gallery7.png";
 export {default as icon1} from "./icon-1.png";
 export {default as icon2} from "./icon-2.png";
 export {default as icon3} from "./icon-3.png";
+export {default as coment1} from "./coment1.png";
+export {default as blog1} from "./blog1.png";
+export { default as blog2} from "./blog2.png";
+export { default as blog3} from "./blog3.png";
+export { default as foteer} from "./foteer.png";
+
+

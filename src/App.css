@@ -961,21 +961,218 @@ body {
 }
 .comment-sec {
   width: 100%;
-  height: 570.95px;
-  background: #acacac;
+  height: 570px;
 }
-.comment-sec h1
-{
+.comment-sec h1 {
   align-content: center;
   text-align: center;
   letter-spacing: 0.8px;
-  padding-top:62px ;
+  padding-top: 62px;
+  color: #f2f2f2;
 }
-.comment-sec p
-{
+.comment-sec p {
   line-height: 25.6px;
   text-align: center;
   letter-spacing: 0.8px;
   padding-top: 23px;
+  color: #acacac;
+}
+.coment-cards img {
+  padding-left: 72px;
+  width: 1115px;
+  height: 222.98px;
+  padding-top: 53px;
+}
+.blog-sec {
+  width: 100%;
+  height: 602.25px;
+}
+.blog {
+  width: 90%;
+  height: 540px;
+  margin: 60px;
+}
+.blog-flex {
+  margin-top: 56px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.blog .head h1 {
+  font-size: 48px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 62.4px;
+  letter-spacing: 0.8px;
+  color: #f2f2f2;
+}
+.blog .head button {
+  width: 170.94px;
+  height: 52px;
+  border-radius: 6px;
+  background: #32a86e;
+  border: none;
+  color: #fff;
+}
+.blog .head button a {
+  text-align: center;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: 0.8px;
+  text-transform: capitalize;
+}
+.blog-card1 {
+  width: 376px;
+  height: 428px;
+  display: flex;
+  border-radius: 15px;
+  gap: 12px;
+  padding: 24px;
+  align-items: flex-start;
+  align-content: space-around;
+  flex-direction: column;
+  background: #21282e;
+}
+.blog-card1 h1 {
+  font-size: 20px;
+  color: #f2f2f2;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 26px;
+  letter-spacing: 0.8px;
+}
+.blog-card1 p {
+  color: #acacac;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 25.6px; /* 160% */
+  letter-spacing: 0.8px;
+}
+.blog-card1 a {
+  color: #32a86e;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 14px;
+  list-style: none;
+  text-decoration: none;
+  letter-spacing: 0.8px;
+}
+.blog-card1 img {
+  width: 100%;
+  border-radius: 15px;
 }
 
+.blog-card2 {
+  width: 376px;
+  height: 428px;
+  display: flex;
+  border-radius: 15px;
+  gap: 12px;
+  padding: 24px;
+  align-items: flex-start;
+  align-content: space-around;
+  flex-direction: column;
+  background: #21282e;
+}
+.blog-card2 h1 {
+  font-size: 20px;
+  color: #f2f2f2;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 26px;
+  letter-spacing: 0.8px;
+}
+.blog-card2 p {
+  color: #acacac;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 25.6px; /* 160% */
+  letter-spacing: 0.8px;
+}
+.blog-card2 a {
+  color: #32a86e;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 14px;
+  list-style: none;
+  text-decoration: none;
+  letter-spacing: 0.8px;
+}
+.blog-card2 img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.blog-card3 {
+  width: 376px;
+  height: 428px;
+  display: flex;
+  border-radius: 15px;
+  gap: 12px;
+  padding: 24px;
+  align-items: flex-start;
+  align-content: space-around;
+  flex-direction: column;
+  background: #21282e;
+}
+.blog-card3 h1 {
+  font-size: 20px;
+  color: #f2f2f2;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 26px;
+  letter-spacing: 0.8px;
+}
+.blog-card3 p {
+  color: #acacac;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 25.6px; /* 160% */
+  letter-spacing: 0.8px;
+}
+.blog-card3 a {
+  color: #32a86e;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 14px;
+  list-style: none;
+  text-decoration: none;
+  letter-spacing: 0.8px;
+}
+.blog-card3 img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.footer-sec {
+  width: 100%;
+  position: relative;
+  height: 527px;
+  background: #21282e;
+}
+.footer-sec img {
+  width: 25px;
+  height: 24px;
+}
+.footer-sec .icon1 {
+  position: relative;
+}
+.footer-sec .icon1 img {
+  position: absolute;
+  right: 24px;
+  top: 24px;
+  z-index: 1;
+}

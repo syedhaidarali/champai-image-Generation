@@ -6,6 +6,8 @@ import Feature from "./components/Feature";
 import Image from "./components/Image";
 import Package from "./components/Package";
 import Comment from "./components/Comment";
+import Blog from "./components/Blog";
+import Footer from "./components/Footer";
 function App() {
   return (
     <>
@@ -21,6 +23,8 @@ function App() {
      <Image/>
     <Package/>
     <Comment/>
+    <Blog/>
+    <Footer/>
     </>
   );
 }
