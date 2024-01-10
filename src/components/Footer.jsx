@@ -1,5 +1,14 @@
 import React from "react";
-import { Logo, footerlink1, footerlink2, foteer } from "../assets";
+import {
+  Logo,
+  footerlink1,
+  footerlink2,
+  foteer,
+  lik1,
+  lik2,
+  lik3,
+  lik4,
+} from "../assets";
 
 const Footer = () => {
   return (
@@ -73,7 +82,35 @@ const Footer = () => {
             Subscribe to Our Newsletter and Stay Updated. Select colors paths on
             screen analyzes.
           </p>
-          <button>Enter email here...</button>
+          <button>
+            {/* <input type="email"  /> */}
+            <label for="email">Enter your email:</label>
+            <input type="email" id="email" name="email"></input>
+            
+          </button>
+        </div>
+      </div>
+      <div className="footer-div2">
+        <div className="footerdev">
+          <div className="foteerlik">
+            <a href="">
+              <img src={lik1} alt="" />
+            </a>
+            <a href="">
+              <img src={lik2} alt="" />
+            </a>
+            <a href="">
+              <img src={lik3} alt="" />
+            </a>
+            <a href="">
+              <img src={lik4} alt="" />
+            </a>
+          </div>
+          <div className="footer-copyright">
+            <p>
+              Copyright2024 <span>champai</span>. All Rights Reserved
+            </p>
+          </div>
         </div>
       </div>
     </div>

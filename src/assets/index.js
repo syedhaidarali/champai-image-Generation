@@ -27,5 +27,9 @@ export { default as blog3} from "./blog3.png";
 export { default as foteer} from "./foteer.png";
 export { default as footerlink1} from "./foteer-link1.png";
 export {default as footerlink2} from "./footer-link2.png";
+export {default as lik1} from "./lik1.png";
+export {default as lik2} from "./lik2.png";
+export {default as lik3} from "./lik3.png";
+export {default as lik4} from "./lik4.png";
 
 
